@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Real-Time Collaborative Document Editor
 
 यह repository एक Next.js आधारित रीयल-टाइम कोलैबोरेटिव डॉक्यूमेंट एडिटर है। नीचे दिए गए निर्देशों से आप इसे GitHub पर push कर सकते हैं, लोकल MongoDB चलाकर डॉक्यूमेंट्स स्टोर कर सकते हैं, और प्रोजेक्ट की कुछ UI सुधारों का उपयोग कर सकते हैं।
@@ -90,3 +91,7 @@ pnpm dev
 - Authentication जोड़ें और documents पर access control लागू करें।
 
 यदि आप चाहें तो मैं GitHub पर remote बनाने और initial push तक मदद कर दूंगा।
+=======
+# Real-Time--Doc-Editor
+This project is a high-performance Real-Time Collaborative Document Editor built with React.js, Next.js 16, and Tailwind CSS. It utilizes WebSockets for instant synchronization and tracks active collaborators in real-time. A MongoDB backend ensures secure data persistence and seamless room-based editing sessions.
+>>>>>>> 277e7325d6695bbb1ac379c47e1525a3016fb29c
